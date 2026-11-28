@@ -9,3 +9,7 @@ ready for the world, split from the private workshop so releases are clean and p
 - **Here:** only stories cleared for public release.
 
 Part of the chain: **Epics** (story workshop) → **Epics-Sagas** (published stories) · **Cantos** (music workshop) → **Cantos-Anthems** (published music).
+
+## Universes
+
+- [**Universe 01 — The City**](universe-01-the-city/) — *Ink*, *The Gift of Death*, *You've Heard of the City* and *Another Path to the City*, one shared world with written rules, plus the crossover outline.
